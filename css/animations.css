@@ -1,0 +1,136 @@
+/* Floating Animation for Crown */
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.crown {
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Heartbeat Animation */
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+.love-message {
+    animation: heartbeat 1.5s ease-in-out infinite;
+}
+
+/* Section Expand Animations */
+.photos-section.expanded .photos-container,
+.music-section.expanded .songs-container {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.photos-section.collapsed .photos-container,
+.music-section.collapsed .songs-container {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.photos-container,
+.songs-container {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.5s ease;
+}
+
+/* Photo Frame Animations */
+.photo-frame {
+    opacity: 0;
+    transform: translateX(-50px);
+    transition: all 0.5s ease;
+}
+
+.photos-section.expanded .photo-frame {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.photos-section.expanded .photo-frame:nth-child(1) {
+    transition-delay: 0.1s;
+}
+
+.photos-section.expanded .photo-frame:nth-child(2) {
+    transition-delay: 0.2s;
+}
+
+.photos-section.expanded .photo-frame:nth-child(3) {
+    transition-delay: 0.3s;
+}
+
+.photo-frame:hover {
+    transform: scale(1.05) rotate(2deg) !important;
+}
+
+/* Song Animations */
+.song {
+    opacity: 0;
+    transform: translateX(50px);
+    transition: all 0.5s ease;
+}
+
+.music-section.expanded .song {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.music-section.expanded .song:nth-child(1) {
+    transition-delay: 0.1s;
+}
+
+.music-section.expanded .song:nth-child(2) {
+    transition-delay: 0.2s;
+}
+
+.music-section.expanded .song:nth-child(3) {
+    transition-delay: 0.3s;
+}
+
+.song:hover {
+    transform: translateX(5px) !important;
+}
+
+/* Toggle Icon Animation */
+.photos-section.expanded .toggle-icon,
+.music-section.expanded .toggle-icon {
+    transform: rotate(180deg);
+}
+
+/* Balloon Animation */
+@keyframes floatUp {
+    0% { 
+        transform: translateY(0) rotate(0deg); 
+        opacity: 1; 
+    }
+    100% { 
+        transform: translateY(-100vh) rotate(360deg); 
+        opacity: 0; 
+    }
+}
+
+/* Sparkle Animation */
+@keyframes sparkleFade {
+    0% { 
+        transform: scale(0); 
+        opacity: 1; 
+    }
+    100% { 
+        transform: scale(2); 
+        opacity: 0; 
+    }
+}
+
+/* Gift Box Animation */
+@keyframes giftOpen {
+    0% { transform: scale(1); }
+    50% { transform: scale(0.9); }
+    100% { transform: scale(1); }
+}
+
+.gift-box.animating {
+    animation: giftOpen 0.5s ease;
+}

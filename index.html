@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Princess Day!</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <div class="crown">👑</div>
+            <h1>Happy Princess Day!</h1>
+            <p class="subtitle">A magical day for our special princess</p>
+        </header>
+
+        <!-- Gift Box Section -->
+        <section class="gift-section">
+            <h2>Your Special Gift</h2>
+            <div class="gift-container">
+                <div class="gift-box" id="giftBox">
+                    <div class="gift-lid"></div>
+                    <div class="gift-body"></div>
+                </div>
+                <p class="gift-message">Click the gift box to reveal your special wishes!</p>
+            </div>
+        </section>
+
+        <!-- Photos Section -->
+        <section class="photos-section collapsed" id="photosSection">
+            <div class="section-header">
+                <h2>Princess Memories</h2>
+                <div class="toggle-icon">▼</div>
+            </div>
+            <div class="photos-container">
+                <div class="photo-frame">
+                    <div class="photo-content">
+                        <div class="photo-placeholder">✨ Memory 1</div>
+                    </div>
+                </div>
+                <div class="photo-frame">
+                    <div class="photo-content">
+                        <div class="photo-placeholder">🌟 Memory 2</div>
+                    </div>
+                </div>
+                <div class="photo-frame">
+                    <div class="photo-content">
+                        <div class="photo-placeholder">🎀 Memory 3</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Music Section -->
+        <section class="music-section collapsed" id="musicSection">
+            <div class="section-header">
+                <h2>Princess Playlist</h2>
+                <div class="toggle-icon">▼</div>
+            </div>
+            <div class="songs-container">
+                <div class="songs">
+                    <div class="song">
+                        <div class="song-info">
+                            <div class="play-button" data-song="song1">▶</div>
+                            <div class="song-details">
+                                <div class="song-title">Beautiful Princess</div>
+                                <div class="song-artist">Royal Melodies</div>
+                                <div class="song-progress">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <audio id="song1" src="music/song1.mp3"></audio>
+                    </div>
+                    <div class="song">
+                        <div class="song-info">
+                            <div class="play-button" data-song="song2">▶</div>
+                            <div class="song-details">
+                                <div class="song-title">Magical Dreams</div>
+                                <div class="song-artist">Fairy Tale Orchestra</div>
+                                <div class="song-progress">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <audio id="song2" src="music/song2.mp3"></audio>
+                    </div>
+                    <div class="song">
+                        <div class="song-info">
+                            <div class="play-button" data-song="song3">▶</div>
+                            <div class="song-details">
+                                <div class="song-title">Royal Celebration</div>
+                                <div class="song-artist">Castle Band</div>
+                                <div class="song-progress">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <audio id="song3" src="music/song3.mp3"></audio>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Love Message Section -->
+        <section class="love-section">
+            <div class="love-message">
+                I Love You! 💖💕💝
+            </div>
+            <div class="name" id="princessName">Princess Khushboo </div>
+        </section>
+
+        <footer>
+            <p>Made with ❤ for the most special princess</p>
+            <div class="credit">Website created by Mr. Sanjeev Kumar Singh</div>
+        </footer>
+    </div>
+
+    <!-- Wishes Modal -->
+    <div class="wishes-modal" id="wishesModal">
+        <div class="wishes-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <h2 class="wishes-title">Special Wishes for Princess! 👑</h2>
+            <div class="wishes-text">
+                <p>My Dearest Princess,</p>
+                <p>Tum kisi crown ki wajah se princess nahi ho — tumhari attitude aur clarity tumhe special banati hai.
+                    👑✨</p>
+                <p>Jo cheez tumhari personality me sabse strong hai, wo hai tumhara calm nature aur over-drama se door
+                    rehna💛</p>
+                <p>Tumhari loyalty aur stability ka level rare hai — aur ye cheez sabko milti nahi</p>
+                <p>Aaj Princess Day hai, par honestly tumhari strength hi tumhe standout banati hai👑⚡</p>
+                <p>Love You Khushoo</p>
+                <p>Happy Princess Day! 💖👑🎀</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confettiCanvas"></canvas>
+
+    <script src="js/music-player.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
